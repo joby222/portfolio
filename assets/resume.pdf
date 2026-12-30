@@ -1,0 +1,188 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3859 >>
+stream
+0.05 0.05 0.08 rg
+0 712 612 80 re f
+0.55 0.36 0.96 rg
+0 708 612 4 re f
+BT
+/F2 22 Tf
+1 1 1 rg
+48 756 Td
+(Alosious) Tj
+/F1 11 Tf
+0.78 0.80 0.88 rg
+0 -20 Td
+(Frontend Developer  |  UI/UX Designer  |  Bengaluru, India) Tj
+0 -14 Td
+(alosious@example.com   |   github.com/alosious   |   linkedin.com/in/alosious) Tj
+ET
+0.12 0.12 0.16 rg
+BT
+/F2 11 Tf
+0.39 0.25 0.85 rg
+48 672 Td
+(PROFILE SUMMARY) Tj
+0.55 0.36 0.96 RG
+1 w
+ET
+48 666 m 564 666 l S
+BT
+/F1 9.5 Tf
+0.15 0.16 0.20 rg
+48 648 Td
+(Detail-oriented Frontend Developer and UI/UX Designer specializing in semantic HTML5, modern CSS3,) Tj
+0 -14 Td
+(and clean vanilla JavaScript. Passionate about accessible interfaces, fluid motion, design systems,) Tj
+0 -14 Td
+(and high-performance static web applications with thoughtful visual craft.) Tj
+/F2 11 Tf
+0.39 0.25 0.85 rg
+0 -30 Td
+(TECHNICAL SKILLS) Tj
+ET
+48 584 m 564 584 l S
+BT
+/F2 9.5 Tf
+0.10 0.11 0.15 rg
+48 566 Td
+(Languages:) Tj
+/F1 9.5 Tf
+68 0 Td
+(HTML5, CSS3, JavaScript (ES6+), TypeScript, Python, SQL, C++) Tj
+/F2 9.5 Tf
+-68 -16 Td
+(Frontend:) Tj
+/F1 9.5 Tf
+68 0 Td
+(Semantic HTML, Flexbox, CSS Grid, Responsive Design, WCAG Accessibility, Animations) Tj
+/F2 9.5 Tf
+-68 -16 Td
+(Tools:) Tj
+/F1 9.5 Tf
+68 0 Td
+(Git & GitHub, VS Code, Chrome DevTools, Figma, Static Hosting (GitHub Pages, Netlify)) Tj
+/F2 9.5 Tf
+-68 -16 Td
+(Design & Other:) Tj
+/F1 9.5 Tf
+82 0 Td
+(UI/UX Design, Wireframing, Prototyping, Design Systems, Cross-Browser QA, Agile) Tj
+/F2 11 Tf
+0.39 0.25 0.85 rg
+-82 -30 Td
+(FEATURED PROJECTS) Tj
+ET
+48 482 m 564 482 l S
+BT
+/F2 10 Tf
+0.10 0.11 0.15 rg
+48 464 Td
+(Orbit Analytics Dashboard  (HTML5, CSS3, JavaScript, SVG Charts)) Tj
+/F1 9.5 Tf
+0.18 0.19 0.24 rg
+0 -14 Td
+(Built a responsive dark-mode SaaS analytics interface featuring interactive KPI cards, SVG trend) Tj
+0 -13 Td
+(visualizations, cohort filtering, and accessible tabular data views.) Tj
+/F2 10 Tf
+0.10 0.11 0.15 rg
+0 -22 Td
+(Nova Task Studio  (HTML5, CSS Grid, Vanilla JS, LocalStorage)) Tj
+/F1 9.5 Tf
+0.18 0.19 0.24 rg
+0 -14 Td
+(Created a distraction-free Kanban sprint planner with drag-and-drop columns, keyboard shortcuts,) Tj
+0 -13 Td
+(priority badges, and persistent client-side storage without any backend dependencies.) Tj
+/F2 10 Tf
+0.10 0.11 0.15 rg
+0 -22 Td
+(Synapse Design System  (CSS Variables, Semantic HTML, ARIA, Vanilla JS)) Tj
+/F1 9.5 Tf
+0.18 0.19 0.24 rg
+0 -14 Td
+(Authored a reusable component library and interactive token playground with fluid typography,) Tj
+0 -13 Td
+(accessible color contrast presets, and copy-ready code snippets.) Tj
+/F2 11 Tf
+0.39 0.25 0.85 rg
+0 -30 Td
+(EDUCATION) Tj
+ET
+48 307 m 564 307 l S
+BT
+/F2 10 Tf
+0.10 0.11 0.15 rg
+48 289 Td
+(B.Tech in Computer Science & Engineering  |  2022 - 2026) Tj
+/F1 9.5 Tf
+0.18 0.19 0.24 rg
+0 -14 Td
+(National Institute of Technology, Surathkal  -  GPA: 8.9 / 10  |  Lead, Frontend Guild) Tj
+/F2 10 Tf
+0.10 0.11 0.15 rg
+0 -22 Td
+(Higher Secondary Certificate (Science & CS)  |  2020 - 2022) Tj
+/F1 9.5 Tf
+0.18 0.19 0.24 rg
+0 -14 Td
+(Delhi Public School, Bengaluru  -  96.4% Distinction  |  Tech-Fest Portal Developer) Tj
+/F2 11 Tf
+0.39 0.25 0.85 rg
+0 -30 Td
+(CERTIFICATIONS & ACHIEVEMENTS) Tj
+ET
+48 203 m 564 203 l S
+BT
+/F1 9.5 Tf
+0.15 0.16 0.20 rg
+48 185 Td
+(- Responsive Web Design Certification  -  freeCodeCamp (2024)) Tj
+0 -15 Td
+(- JavaScript Algorithms & Data Structures  -  freeCodeCamp (2024)) Tj
+0 -15 Td
+(- UI/UX Design Specialization  -  Interaction Design Foundation (2025)) Tj
+0 -15 Td
+(- 1st Place, National Web Craft Hackathon (2025)  -  Out of 140+ competing teams) Tj
+0 -15 Td
+(- Open-Source Contributor  -  200+ contributions to accessibility & UI starter kits) Tj
+0 -15 Td
+(- Dean's Honor List  -  Academic Excellence & Technical Mentorship (2023 - 2025)) Tj
+/F1 8 Tf
+0.45 0.48 0.56 rg
+0 -42 Td
+(Note: Replace this placeholder resume with your own assets/resume.pdf file.) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4307
+%%EOF

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07080d">
+  <title>404 — Page Not Found | Alosious</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%238b5cf6'/%3E%3Cstop offset='100%25' stop-color='%233b82f6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230b0d14'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='system-ui,sans-serif' font-weight='700' font-size='26'%3EAL%3C/text%3E%3C/svg%3E">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 1.5rem;
+      font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+      color: #f3f4f8;
+      background:
+        radial-gradient(circle at 20% 15%, rgba(124, 58, 237, 0.2), transparent 42%),
+        radial-gradient(circle at 80% 85%, rgba(59, 130, 246, 0.18), transparent 42%),
+        #06070c;
+    }
+    .card {
+      width: min(100%, 480px);
+      text-align: center;
+      padding: 3rem 2.25rem;
+      border-radius: 22px;
+      background: rgba(16, 19, 30, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+    .code {
+      font-size: clamp(4rem, 12vw, 5.5rem);
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.04em;
+      background: linear-gradient(135deg, #a78bfa 0%, #7c3aed 45%, #3b82f6 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      font-size: 1.45rem;
+      font-weight: 700;
+      margin-bottom: 0.65rem;
+    }
+    p {
+      color: #a1a7bc;
+      font-size: 0.96rem;
+      line-height: 1.6;
+      margin-bottom: 1.85rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.7rem;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #ffffff;
+      text-decoration: none;
+      background: linear-gradient(135deg, #a78bfa 0%, #7c3aed 45%, #3b82f6 100%);
+      box-shadow: 0 8px 24px rgba(124, 58, 237, 0.35);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(99, 102, 241, 0.45);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="code" aria-hidden="true">404</div>
+    <h1>Page not found</h1>
+    <p>The page you're looking for doesn't exist or may have been moved. Head back to the portfolio to explore projects and more.</p>
+    <a href="./" class="btn" id="home-link">&larr; Back to Portfolio</a>
+  </main>
+  <script>
+    // Handle nested invalid URLs on GitHub Pages project sites (e.g. /repo-name/bad/path)
+    (function () {
+      const link = document.getElementById('home-link');
+      const parts = window.location.pathname.split('/').filter(Boolean);
+      if (window.location.hostname.endsWith('github.io') && parts.length >= 1) {
+        link.setAttribute('href', '/' + parts[0] + '/');
+      } else {
+        link.setAttribute('href', 'index.html');
+      }
+    })();
+  </script>
+</body>
+</html>

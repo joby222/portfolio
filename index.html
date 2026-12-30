@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Alosious — Frontend Developer & UI/UX Designer specializing in clean HTML5, CSS3, and Vanilla JavaScript interfaces.">
+  <meta name="author" content="Alosious">
+  <meta name="theme-color" content="#07080d">
+  <!-- Open Graph / Social Sharing Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Alosious — Frontend Developer & UI/UX Designer">
+  <meta property="og:description" content="Personal portfolio showcasing responsive web apps, design systems, skills, and frontend engineering projects.">
+  <meta property="og:image" content="images/project1.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alosious — Frontend Developer & UI/UX Designer">
+  <meta name="twitter:description" content="Personal portfolio showcasing responsive web apps, design systems, skills, and frontend engineering projects.">
+  <meta name="twitter:image" content="images/project1.png">
+  <title>Alosious — Frontend Developer &amp; UI/UX Designer</title>
+  <link rel="stylesheet" href="css/style.css">
+  <noscript>
+    <style>
+      .reveal { opacity: 1 !important; transform: none !important; }
+      .skill-bar__fill { width: var(--level) !important; }
+    </style>
+  </noscript>
+  <!-- Zero-dependency inline SVG favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%238b5cf6'/%3E%3Cstop offset='100%25' stop-color='%233b82f6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230b0d14'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='system-ui,sans-serif' font-weight='700' font-size='26'%3EAL%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Ambient Background Layers (pure CSS decoration) -->
+  <div class="bg-effects" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow--purple"></div>
+    <div class="bg-glow bg-glow--blue"></div>
+    <div class="bg-glow bg-glow--bottom"></div>
+  </div>
+
+  <!-- =====================================================================
+       STICKY NAVIGATION BAR
+       ===================================================================== -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <!-- Brand / Logo: Replace initials & name with yours -->
+      <a href="#home" class="brand" aria-label="Alosious — Back to top">
+        <span class="brand__mark" aria-hidden="true">AL</span>
+        <span class="brand__text">Alosious<span class="text-gradient">.</span></span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#home" class="nav-link is-active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Awards</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="nav-links__cta-mobile">
+          <a href="assets/resume.pdf" class="btn btn--primary btn--sm" download="Alosious-Resume.pdf">
+            Download Resume
+          </a>
+        </li>
+      </ul>
+
+      <!-- Desktop Resume Button + Mobile Hamburger -->
+      <div class="nav-actions">
+        <a href="assets/resume.pdf" class="btn btn--outline btn--sm nav-resume-btn" download="Alosious-Resume.pdf">
+          <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>Resume</span>
+        </a>
+
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburger-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </nav>
+    <!-- Subtle reading/scroll progress bar -->
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         HOME / HERO SECTION
+         =================================================================== -->
+    <section id="home" class="hero section">
+      <div class="container hero__grid">
+        <div class="hero__content reveal reveal--up">
+          <div class="status-pill">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            <span>Available for Frontend &amp; UI/UX Roles</span>
+          </div>
+
+          <p class="hero__eyebrow">Hello, I'm</p>
+          <!-- Replace with your full name -->
+          <h1 class="hero__title">
+            <span class="text-gradient">Alosious</span>
+          </h1>
+
+          <!-- Animated Typing Role Effect -->
+          <p class="hero__role" aria-live="polite">
+            <span class="hero__role-prefix">I'm a </span>
+            <span id="typing-text" class="hero__typing text-gradient">Frontend Developer</span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </p>
+
+          <!-- Replace with your personal introduction -->
+          <p class="hero__intro">
+            I craft fast, accessible, and visually refined web experiences with clean
+            HTML5, modern CSS3, and vanilla JavaScript. Focused on turning complex ideas
+            into calm, intuitive interfaces that feel effortless on every screen.
+          </p>
+
+          <!-- Primary Hero CTAs -->
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">
+              <span>View Projects</span>
+              <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn--glass">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <!-- Social Media Links -->
+          <div class="hero__socials" aria-label="Social media profiles">
+            <a href="https://github.com/alosious" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+              </svg>
+            </a>
+            <a href="https://linkedin.com/in/alosious" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+            <a href="https://x.com/alosious" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter) profile">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4l11.733 16h4.267l-11.733 -16z"/>
+                <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/>
+              </svg>
+            </a>
+            <a href="mailto:alosious@example.com" class="social-icon" aria-label="Send an email">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile Image Frame -->
+        <div class="hero__visual reveal reveal--scale">
+          <div class="profile-frame">
+            <div class="profile-frame__ring" aria-hidden="true"></div>
+            <div class="profile-frame__image-wrap">
+              <!-- Replace images/profile.png with your own photo -->
+              <img
+                src="images/profile.png"
+                alt="Portrait of Alosious, Frontend Developer and UI/UX Designer"
+                class="profile-frame__img"
+                width="420"
+                height="420"
+                loading="eager"
+              >
+            </div>
+
+            <!-- Tasteful Floating Highlight Badges -->
+            <div class="float-badge float-badge--top glass-card" aria-hidden="true">
+              <span class="float-badge__icon">
+                <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"/>
+                  <polyline points="8 6 2 12 8 18"/>
+                </svg>
+              </span>
+              <div>
+                <span class="float-badge__value">Clean Code</span>
+                <span class="float-badge__label">Semantic &amp; Fast</span>
+              </div>
+            </div>
+
+            <div class="float-badge float-badge--bottom glass-card" aria-hidden="true">
+              <span class="float-badge__icon float-badge__icon--blue">
+                <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                  <polyline points="2 17 12 22 22 17"/>
+                  <polyline points="2 12 12 17 22 12"/>
+                </svg>
+              </span>
+              <div>
+                <span class="float-badge__value">15+ Projects</span>
+                <span class="float-badge__label">UI &amp; Web Craft</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Me section">
+        <span class="scroll-indicator__mouse" aria-hidden="true">
+          <span class="scroll-indicator__wheel"></span>
+        </span>
+        <span class="scroll-indicator__text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ===================================================================
+         ABOUT ME SECTION
+         =================================================================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal reveal--up">
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title">Crafting digital interfaces with <span class="text-gradient">purpose</span></h2>
+          <p class="section-subtitle">
+            A blend of engineering discipline, visual curiosity, and respect for the fundamentals of the web.
+          </p>
+        </div>
+
+        <div class="about__grid">
+          <!-- Left: Narrative Bio -->
+          <div class="about__narrative glass-card reveal reveal--up">
+            <h3 class="about__heading">Hi there — I'm Alosious.</h3>
+            <p>
+              I'm a Computer Science undergraduate and frontend developer based in
+              <strong>Bengaluru, India</strong>, passionate about building responsive,
+              accessible websites that balance striking dark-mode aesthetics with
+              rock-solid engineering.
+            </p>
+            <p>
+              My journey began when I redesigned my school's tech-fest portal with plain
+              HTML and CSS. Since then, I've focused deeply on mastering core web standards,
+              scalable CSS architecture, smooth micro-interactions, and thoughtful UI/UX
+              design systems — proving you don't need bloated stacks to ship memorable software.
+            </p>
+            <p>
+              Whether I'm sketching wireframes, tuning typographic rhythm, or optimizing
+              scroll performance in vanilla JavaScript, I aim to create products that feel
+              crisp, intentional, and human-friendly.
+            </p>
+
+            <div class="about__cta-row">
+              <a href="assets/resume.pdf" class="btn btn--primary" download="Alosious-Resume.pdf">
+                <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                <span>Download Resume</span>
+              </a>
+              <a href="#contact" class="btn btn--ghost">Let's talk &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Right: Structured Info Cards -->
+          <div class="about__details">
+            <article class="info-card glass-card reveal reveal--up" data-delay="1">
+              <span class="info-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="4"/>
+                  <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="info-card__title">Background</h3>
+                <p class="info-card__text">
+                  Frontend-focused CS student &amp; campus guild lead with hands-on experience building responsive web interfaces, hackathon prototypes, and open-source UI kits.
+                </p>
+              </div>
+            </article>
+
+            <article class="info-card glass-card reveal reveal--up" data-delay="2">
+              <span class="info-card__icon info-card__icon--blue" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                  <path d="M2 17l10 5 10-5"/>
+                  <path d="M2 12l10 5 10-5"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="info-card__title">Interests</h3>
+                <p class="info-card__text">
+                  Design systems, dark-mode typography, WCAG accessibility, subtle CSS motion, performance profiling, and minimalist productivity tools.
+                </p>
+              </div>
+            </article>
+
+            <article class="info-card glass-card reveal reveal--up" data-delay="3">
+              <span class="info-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="info-card__title">Education</h3>
+                <p class="info-card__text">
+                  B.Tech in Computer Science &amp; Engineering at NIT Surathkal (2022–2026) with an 8.9/10 GPA and coursework in HCI and Web Engineering.
+                </p>
+              </div>
+            </article>
+
+            <article class="info-card glass-card reveal reveal--up" data-delay="4">
+              <span class="info-card__icon info-card__icon--blue" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <circle cx="12" cy="12" r="6"/>
+                  <circle cx="12" cy="12" r="2"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="info-card__title">Career Goals</h3>
+                <p class="info-card__text">
+                  Join a product-driven engineering team as a Frontend Engineer or UI Designer where I can build resilient design systems and delightful user journeys.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Quick Metrics Strip -->
+        <div class="stats-strip glass-card reveal reveal--up">
+          <div class="stat">
+            <span class="stat__number text-gradient">15+</span>
+            <span class="stat__label">Completed Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number text-gradient">8.9</span>
+            <span class="stat__label">Academic GPA / 10</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number text-gradient">200+</span>
+            <span class="stat__label">Open-Source Contributions</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number text-gradient">3+</span>
+            <span class="stat__label">Certifications &amp; Awards</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SKILLS SECTION
+         =================================================================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal reveal--up">
+          <span class="section-eyebrow">02 / Technical Skills</span>
+          <h2 class="section-title">Tools &amp; craft I work with <span class="text-gradient">daily</span></h2>
+          <p class="section-subtitle">
+            Structured across core programming fundamentals, modern frontend engineering, developer tooling, and design thinking.
+          </p>
+        </div>
+
+        <div class="skills__grid">
+          <!-- Category 1: Programming Languages -->
+          <article class="skill-card glass-card reveal reveal--up" data-delay="1">
+            <div class="skill-card__header">
+              <span class="skill-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"/>
+                  <polyline points="8 6 2 12 8 18"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-card__title">Programming Languages</h3>
+                <p class="skill-card__meta">Core syntax &amp; problem solving</p>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-item__top"><span>JavaScript (ES6+)</span><span class="skill-item__level">92%</span></div>
+                <div class="skill-bar"><span class="skill-bar__fill" style="--level: 92%"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__top"><span>HTML5</span><span class="skill-item__level">96%</span></div>
+                <div class="skill-bar"><span class="skill-bar__fill" style="--level: 96%"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__top"><span>CSS3</span><span class="skill-item__level">94%</span></div>
+                <div class="skill-bar"><span class="skill-bar__fill" style="--level: 94%"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__top"><span>TypeScript</span><span class="skill-item__level">78%</span></div>
+                <div class="skill-bar"><span class="skill-bar__fill" style="--level: 78%"></span></div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__top"><span>Python &amp; C++</span><span class="skill-item__level">80%</span></div>
+                <div class="skill-bar"><span class="skill-bar__fill" style="--level: 80%"></span></div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 2: Frontend Development -->
+          <article class="skill-card glass-card reveal reveal--up" data-delay="2">
+            <div class="skill-card__header">
+              <span class="skill-card__icon skill-card__icon--blue" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-card__title">Frontend Development</h3>
+                <p class="skill-card__meta">Responsive &amp; accessible UI</p>
+              </div>
+            </div>
+            <div class="tag-cloud">
+              <span class="skill-tag">Semantic HTML5</span>
+              <span class="skill-tag">Flexbox &amp; CSS Grid</span>
+              <span class="skill-tag">CSS Custom Properties</span>
+              <span class="skill-tag">Responsive Layouts</span>
+              <span class="skill-tag">DOM Manipulation</span>
+              <span class="skill-tag">Web Animations</span>
+              <span class="skill-tag">WCAG Accessibility</span>
+              <span class="skill-tag">ARIA Patterns</span>
+              <span class="skill-tag">SVG Graphics</span>
+              <span class="skill-tag">Core Web Vitals</span>
+            </div>
+          </article>
+
+          <!-- Category 3: Tools and Technologies -->
+          <article class="skill-card glass-card reveal reveal--up" data-delay="3">
+            <div class="skill-card__header">
+              <span class="skill-card__icon skill-card__icon--blue" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-card__title">Tools and Technologies</h3>
+                <p class="skill-card__meta">Workflow, testing &amp; shipping</p>
+              </div>
+            </div>
+            <div class="tag-cloud">
+              <span class="skill-tag">Git &amp; GitHub</span>
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">Chrome DevTools</span>
+              <span class="skill-tag">Figma</span>
+              <span class="skill-tag">Lighthouse Audits</span>
+              <span class="skill-tag">LocalStorage API</span>
+              <span class="skill-tag">GitHub Pages</span>
+              <span class="skill-tag">Netlify</span>
+              <span class="skill-tag">Terminal / CLI</span>
+              <span class="skill-tag">JSON &amp; Web Storage</span>
+            </div>
+          </article>
+
+          <!-- Category 4: Other Skills -->
+          <article class="skill-card glass-card reveal reveal--up" data-delay="4">
+            <div class="skill-card__header">
+              <span class="skill-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                  <line x1="9" y1="9" x2="9.01" y2="9"/>
+                  <line x1="15" y1="9" x2="15.01" y2="9"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-card__title">Other Skills</h3>
+                <p class="skill-card__meta">Design craft &amp; collaboration</p>
+              </div>
+            </div>
+            <div class="tag-cloud">
+              <span class="skill-tag">UI/UX Design</span>
+              <span class="skill-tag">Wireframing</span>
+              <span class="skill-tag">Design Systems</span>
+              <span class="skill-tag">Visual Hierarchy</span>
+              <span class="skill-tag">Cross-Browser QA</span>
+              <span class="skill-tag">Technical Writing</span>
+              <span class="skill-tag">Code Review</span>
+              <span class="skill-tag">Agile Teamwork</span>
+              <span class="skill-tag">Mentorship</span>
+              <span class="skill-tag">Problem Solving</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PROJECTS SECTION
+         =================================================================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal reveal--up">
+          <span class="section-eyebrow">03 / Featured Projects</span>
+          <h2 class="section-title">Selected work &amp; <span class="text-gradient">case studies</span></h2>
+          <p class="section-subtitle">
+            Static-first web applications crafted for clarity, speed, and tactile interaction.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="project-filters reveal reveal--up" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="dashboard" aria-pressed="false">Dashboards</button>
+          <button type="button" class="filter-btn" data-filter="webapp" aria-pressed="false">Web Apps</button>
+          <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">Design Systems</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects__grid" id="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card reveal reveal--up" data-category="dashboard" data-delay="1">
+            <div class="project-card__media">
+              <img
+                src="images/project1.png"
+                alt="Orbit Analytics Dashboard dark-mode SaaS user interface preview"
+                class="project-card__img"
+                width="640"
+                height="360"
+                loading="lazy"
+              >
+              <span class="project-card__badge">Dashboard</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Orbit Analytics Dashboard</h3>
+              <p class="project-card__desc">
+                A sleek dark-mode SaaS analytics interface presenting KPI snapshots,
+                interactive cohort filtering, SVG trend charts, and responsive data tables.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Vanilla JS</li>
+                <li>SVG Charts</li>
+              </ul>
+              <div class="project-card__actions">
+                <a
+                  href="https://github.com/alosious/orbit-analytics-dashboard"
+                  class="btn btn--outline btn--sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <button
+                  type="button"
+                  class="btn btn--primary btn--sm js-open-project"
+                  data-project="orbit"
+                >
+                  <span>Live Demo</span>
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                    <polyline points="15 3 21 3 21 9"/>
+                    <line x1="10" y1="14" x2="21" y2="3"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card reveal reveal--up" data-category="webapp" data-delay="2">
+            <div class="project-card__media">
+              <img
+                src="images/project2.png"
+                alt="Nova Task Studio Kanban board dark-mode application preview"
+                class="project-card__img"
+                width="640"
+                height="360"
+                loading="lazy"
+              >
+              <span class="project-card__badge">Web App</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Nova Task Studio</h3>
+              <p class="project-card__desc">
+                A distraction-free Kanban sprint planner featuring smooth drag-and-drop
+                columns, keyboard shortcuts, priority pills, and offline-ready LocalStorage state.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS Grid</li>
+                <li>JavaScript</li>
+                <li>LocalStorage</li>
+              </ul>
+              <div class="project-card__actions">
+                <a
+                  href="https://github.com/alosious/nova-task-studio"
+                  class="btn btn--outline btn--sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <button
+                  type="button"
+                  class="btn btn--primary btn--sm js-open-project"
+                  data-project="nova"
+                >
+                  <span>Live Demo</span>
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                    <polyline points="15 3 21 3 21 9"/>
+                    <line x1="10" y1="14" x2="21" y2="3"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass-card reveal reveal--up" data-category="design" data-delay="3">
+            <div class="project-card__media">
+              <img
+                src="images/project3.png"
+                alt="Synapse Design System reusable UI components and token swatches preview"
+                class="project-card__img"
+                width="640"
+                height="360"
+                loading="lazy"
+              >
+              <span class="project-card__badge">Design System</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Synapse Design System</h3>
+              <p class="project-card__desc">
+                An accessible component library and token playground with fluid typography
+                scales, WCAG-checked contrast presets, and copy-ready CSS patterns.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>CSS Variables</li>
+                <li>Semantic HTML</li>
+                <li>ARIA</li>
+                <li>Vanilla JS</li>
+              </ul>
+              <div class="project-card__actions">
+                <a
+                  href="https://github.com/alosious/synapse-design-system"
+                  class="btn btn--outline btn--sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <button
+                  type="button"
+                  class="btn btn--primary btn--sm js-open-project"
+                  data-project="synapse"
+                >
+                  <span>Live Demo</span>
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                    <polyline points="15 3 21 3 21 9"/>
+                    <line x1="10" y1="14" x2="21" y2="3"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         EDUCATION SECTION (VERTICAL TIMELINE)
+         =================================================================== -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal reveal--up">
+          <span class="section-eyebrow">04 / Education</span>
+          <h2 class="section-title">Academic <span class="text-gradient">journey</span></h2>
+          <p class="section-subtitle">
+            Foundations in computer science, systems thinking, and human-centered interface design.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal reveal--up" data-delay="1">
+            <span class="timeline__marker" aria-hidden="true"></span>
+            <article class="timeline__card glass-card">
+              <div class="timeline__top">
+                <span class="timeline__year">2022 – 2026</span>
+                <span class="timeline__score">GPA: 8.9 / 10</span>
+              </div>
+              <h3 class="timeline__course">B.Tech in Computer Science &amp; Engineering</h3>
+              <p class="timeline__institution">National Institute of Technology, Surathkal</p>
+              <p class="timeline__desc">
+                Focused on Human-Computer Interaction, Web Engineering, Data Structures, and
+                Software Architecture. Lead organizer of the campus Frontend Guild, mentoring
+                60+ peers in semantic HTML, CSS architecture, and accessible UI design.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline__item reveal reveal--up" data-delay="2">
+            <span class="timeline__marker" aria-hidden="true"></span>
+            <article class="timeline__card glass-card">
+              <div class="timeline__top">
+                <span class="timeline__year">2020 – 2022</span>
+                <span class="timeline__score">96.4% Distinction</span>
+              </div>
+              <h3 class="timeline__course">Higher Secondary Certificate (Science &amp; CS)</h3>
+              <p class="timeline__institution">Delhi Public School, Bengaluru</p>
+              <p class="timeline__desc">
+                Specialized in Physics, Mathematics, and Computer Science. Designed and built
+                the school's annual tech-fest website using pure HTML, CSS, and vanilla JavaScript,
+                serving 2,500+ student visitors.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline__item reveal reveal--up" data-delay="3">
+            <span class="timeline__marker" aria-hidden="true"></span>
+            <article class="timeline__card glass-card">
+              <div class="timeline__top">
+                <span class="timeline__year">2018 – 2020</span>
+                <span class="timeline__score">95.8% Aggregate</span>
+              </div>
+              <h3 class="timeline__course">Secondary School Certificate</h3>
+              <p class="timeline__institution">Delhi Public School, Bengaluru</p>
+              <p class="timeline__desc">
+                Graduated with academic honors in Mathematics and Information Technology.
+                Awarded First Place in the inter-school UI design sprint for crafting a
+                mobile-first library companion concept.
+              </p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CERTIFICATIONS & ACHIEVEMENTS SECTION
+         =================================================================== -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header reveal reveal--up">
+          <span class="section-eyebrow">05 / Certifications &amp; Achievements</span>
+          <h2 class="section-title">Milestones &amp; <span class="text-gradient">recognition</span></h2>
+          <p class="section-subtitle">
+            Continuous learning backed by verified coursework, hackathon wins, and community contributions.
+          </p>
+        </div>
+
+        <div class="certs__grid">
+          <article class="cert-card glass-card reveal reveal--up" data-delay="1">
+            <div class="cert-card__top">
+              <span class="cert-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6"/>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+                </svg>
+              </span>
+              <span class="cert-card__tag">Certification</span>
+            </div>
+            <h3 class="cert-card__title">Responsive Web Design</h3>
+            <p class="cert-card__issuer">freeCodeCamp &middot; 2024</p>
+            <p class="cert-card__desc">
+              Completed 300+ hours covering semantic HTML5, modern CSS layout systems, accessibility standards, and responsive portfolio engineering.
+            </p>
+          </article>
+
+          <article class="cert-card glass-card reveal reveal--up" data-delay="2">
+            <div class="cert-card__top">
+              <span class="cert-card__icon cert-card__icon--blue" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"/>
+                  <polyline points="8 6 2 12 8 18"/>
+                </svg>
+              </span>
+              <span class="cert-card__tag">Certification</span>
+            </div>
+            <h3 class="cert-card__title">JavaScript Algorithms &amp; Data Structures</h3>
+            <p class="cert-card__issuer">freeCodeCamp &middot; 2024</p>
+            <p class="cert-card__desc">
+              Mastered ES6+ fundamentals, functional programming, recursion, asynchronous logic, and DOM-driven application architecture.
+            </p>
+          </article>
+
+          <article class="cert-card glass-card reveal reveal--up" data-delay="3">
+            <div class="cert-card__top">
+              <span class="cert-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                  <path d="M2 2l7.586 7.586"/>
+                  <circle cx="11" cy="11" r="2"/>
+                </svg>
+              </span>
+              <span class="cert-card__tag">Certification</span>
+            </div>
+            <h3 class="cert-card__title">UI/UX Design Specialization</h3>
+            <p class="cert-card__issuer">Interaction Design Foundation &middot; 2025</p>
+            <p class="cert-card__desc">
+              Studied visual hierarchy, usability heuristics, rapid wireframing, contrast guidelines, and design-to-code handoff workflows.
+            </p>
+          </article>
+
+          <article class="cert-card glass-card reveal reveal--up" data-delay="4">
+            <div class="cert-card__top">
+              <span class="cert-card__icon cert-card__icon--blue" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
+                  <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
+                  <path d="M4 22h16"/>
+                  <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/>
+                  <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/>
+                  <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+                </svg>
+              </span>
+              <span class="cert-card__tag cert-card__tag--accent">1st Place Award</span>
+            </div>
+            <h3 class="cert-card__title">National Web Craft Hackathon</h3>
+            <p class="cert-card__issuer">WebCraft India &middot; 2025</p>
+            <p class="cert-card__desc">
+              Won first place among 140+ competing teams for building an accessible, zero-dependency browser CSS layout editor in 36 hours.
+            </p>
+          </article>
+
+          <article class="cert-card glass-card reveal reveal--up" data-delay="5">
+            <div class="cert-card__top">
+              <span class="cert-card__icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="6" y1="3" x2="6" y2="15"/>
+                  <circle cx="18" cy="6" r="3"/>
+                  <circle cx="6" cy="18" r="3"/>
+                  <path d="M18 9a9 9 0 0 1-9 9"/>
+                </svg>
+              </span>
+              <span class="cert-card__tag cert-card__tag--accent">Achievement</span>
+            </div>
+            <h3 class="cert-card__title">Open-Source Contributor</h3>
+            <p class="cert-card__issuer">GitHub Community &middot; 2024 – Present</p>
+            <p class="cert-card__desc">
+              Contributed 200+ commits spanning keyboard-accessible modals, responsive CSS starter kits, and beginner-friendly documentation guides.
+            </p>
+          </article>
+
+          <article class="cert-card glass-card reveal reveal--up" data-delay="6">
+            <div class="cert-card__top">
+              <span class="cert-card__icon cert-card__icon--blue" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+              </span>
+              <span class="cert-card__tag cert-card__tag--accent">Honor</span>
+            </div>
+            <h3 class="cert-card__title">Dean's Honor List</h3>
+            <p class="cert-card__issuer">NIT Surathkal &middot; 2023 – 2025</p>
+            <p class="cert-card__desc">
+              Recognized across consecutive semesters for outstanding academic standing in Computer Science and active peer mentorship.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CONTACT SECTION
+         =================================================================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal reveal--up">
+          <span class="section-eyebrow">06 / Contact</span>
+          <h2 class="section-title">Let's build something <span class="text-gradient">memorable</span></h2>
+          <p class="section-subtitle">
+            Open to frontend engineering roles, internships, freelance UI projects, and thoughtful collaborations.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <!-- Left: Contact Details & Socials -->
+          <div class="contact__info reveal reveal--up">
+            <div class="contact-card glass-card">
+              <h3 class="contact-card__heading">Reach out directly</h3>
+              <p class="contact-card__text">
+                Feel free to email me directly or connect on GitHub and LinkedIn. I typically
+                respond within 24–48 hours.
+              </p>
+
+              <div class="contact-methods">
+                <div class="contact-method">
+                  <span class="contact-method__icon" aria-hidden="true">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="4" width="20" height="16" rx="2"/>
+                      <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                  </span>
+                  <div class="contact-method__content">
+                    <span class="contact-method__label">Email</span>
+                    <a href="mailto:alosious@example.com" class="contact-method__value">alosious@example.com</a>
+                  </div>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    id="copy-email-btn"
+                    data-email="alosious@example.com"
+                    aria-label="Copy email address"
+                  >
+                    Copy
+                  </button>
+                </div>
+
+                <div class="contact-method">
+                  <span class="contact-method__icon contact-method__icon--blue" aria-hidden="true">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                      <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                  </span>
+                  <div class="contact-method__content">
+                    <span class="contact-method__label">Location</span>
+                    <span class="contact-method__value">Bengaluru, India &middot; Open to Remote</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-socials">
+                <a href="https://github.com/alosious" class="social-pill" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com/in/alosious" class="social-pill" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/>
+                    <rect x="2" y="9" width="4" height="12"/>
+                    <circle cx="4" cy="4" r="2"/>
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+                <a href="https://x.com/alosious" class="social-pill" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 4l11.733 16h4.267l-11.733 -16z"/>
+                    <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/>
+                  </svg>
+                  <span>X / Twitter</span>
+                </a>
+                <a href="mailto:alosious@example.com" class="social-pill">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                  <span>Direct Email</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Static Contact Form (honestly labeled frontend demo + mailto composer) -->
+          <div class="contact__form-wrap glass-card reveal reveal--up" data-delay="1">
+            <div class="demo-notice" role="note">
+              <span class="demo-notice__badge">Frontend Demo</span>
+              <p>
+                Static site — no backend server is connected. Submitting validates your inputs
+                and prepares a ready-to-send <code>mailto:</code> draft in your email app.
+              </p>
+            </div>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Your Name</label>
+                  <input type="text" id="contact-name" name="name" placeholder="Jane Doe" autocomplete="name" required>
+                  <span class="form-error" id="error-name" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Your Email</label>
+                  <input type="email" id="contact-email" name="email" placeholder="jane@example.com" autocomplete="email" required>
+                  <span class="form-error" id="error-email" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <input type="text" id="contact-subject" name="subject" placeholder="Frontend Opportunity / Project Collaboration" required>
+                <span class="form-error" id="error-subject" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="Hi Alosious, I'd love to discuss..." required></textarea>
+                <span class="form-error" id="error-message" aria-live="polite"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn--primary">
+                  <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"/>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                  </svg>
+                  <span>Open in Email Client</span>
+                </button>
+                <button type="button" id="preview-form-btn" class="btn btn--glass">
+                  <span>Preview Draft</span>
+                </button>
+              </div>
+
+              <!-- Accessible Live Status / Demo Draft Output -->
+              <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#home" class="brand">
+          <span class="brand__mark" aria-hidden="true">AL</span>
+          <span class="brand__text">Alosious<span class="text-gradient">.</span></span>
+        </a>
+        <p class="footer__tagline">
+          Designed &amp; built with semantic HTML5, CSS3, and Vanilla JavaScript.
+        </p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="current-year">2026</span> Alosious. All rights reserved.</p>
+        <p class="footer__note">Zero frameworks &middot; Static frontend architecture</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       BACK TO TOP BUTTON (with circular SVG scroll progress ring)
+       ===================================================================== -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Scroll back to top"
+  >
+    <svg class="back-to-top__ring" viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="back-to-top__track" cx="24" cy="24" r="21" />
+      <circle class="back-to-top__progress" id="back-to-top-progress" cx="24" cy="24" r="21" />
+    </svg>
+    <svg class="icon icon--sm back-to-top__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <line x1="12" y1="19" x2="12" y2="5"/>
+      <polyline points="5 12 12 5 19 12"/>
+    </svg>
+  </button>
+
+  <!-- =====================================================================
+       PROJECT PREVIEW MODAL (for static Live Demo showcase)
+       ===================================================================== -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel glass-card">
+      <button type="button" class="modal__close" id="modal-close-btn" aria-label="Close project preview">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+
+      <div class="modal__media">
+        <img id="modal-img" src="" alt="" class="modal__img">
+      </div>
+
+      <div class="modal__content">
+        <span class="modal__badge" id="modal-badge">Showcase</span>
+        <h3 class="modal__title" id="modal-title">Project Title</h3>
+        <p class="modal__desc" id="modal-desc"></p>
+
+        <h4 class="modal__subheading">Key Highlights</h4>
+        <ul class="modal__highlights" id="modal-highlights"></ul>
+
+        <ul class="tech-list" id="modal-tech" aria-label="Technologies used"></ul>
+
+        <div class="modal__footer">
+          <p class="modal__demo-note">
+            Static preview — replace this modal trigger with your hosted demo URL once deployed.
+          </p>
+          <a id="modal-github-link" href="#" class="btn btn--primary btn--sm" target="_blank" rel="noopener noreferrer">
+            <span>View Source on GitHub</span>
+            <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+              <polyline points="15 3 21 3 21 9"/>
+              <line x1="10" y1="14" x2="21" y2="3"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vanilla JavaScript (kept completely separate from HTML & CSS) -->
+  <script src="js/script.js"></script>
+</body>
+</html>
